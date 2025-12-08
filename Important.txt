@@ -1,0 +1,5 @@
+https://cors-anywhere.herokuapp.com/corsdemo
+
+
+REQUEST HERE TO APPROVE FOR THE DEMO SERVER.
+so THAT THE API WILL GENERATE RANDOM QUOTES.
